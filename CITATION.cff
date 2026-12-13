@@ -1,0 +1,23 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EvoRAM-Listings: weightless RAM networks evolved by a genetic algorithm for e-commerce listing text"
+type: software
+version: 1.0.0
+date-released: 2026-12-13
+license: MIT
+
+authors:
+  - family-names: Barbosa
+    given-names: Eduardo Somensi
+    affiliation: Universidade de São Paulo (USP)
+
+repository-code: "https://github.com/edusbarbosa/evoram-listings"
+
+keywords:
+  - genetic algorithm
+  - weightless neural network
+  - RAM network
+  - e-commerce  
+  - text mining
+
