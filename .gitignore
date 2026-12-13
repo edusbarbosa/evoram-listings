@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+# Real (anonymized) data is distributed separately; see data/README.md
+data/public/
